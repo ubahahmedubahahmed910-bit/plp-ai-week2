@@ -1,0 +1,14 @@
+Cell 7: 6. Save Clean Data
+sales.to_csv("clean_sales.csv", index=False)
+print("Saved clean_sales.csv successfully.")
+Cell 8 (Markdown Cell): 3 Insights for Mama Wanjiku
+### 3 Key Insights for Mama Wanjiku
+
+1. **Unga is your top revenue earner despite selling fewer units than Milk.**
+   Unga generated **KES 1,890** (from just 9 units sold), making up **35.5%** of the week's total revenue of **KES 5,320**—slightly ahead of Milk at **KES 1,680** (28 units). *So what:* Keep Unga well-stocked at all times because running out of it hits daily cash flow much harder than running out of lower-priced items.
+
+2. **Most customers prefer paying with M-Pesa over Cash.**
+   M-Pesa brought in **KES 3,250** (**61.1%** of total sales), compared to **KES 2,070** (**38.9%**) in Cash. *So what:* Make sure your M-Pesa Till/Pochi number is clearly displayed at the counter and check that you have enough float/liquidity to manage supplier restocks digitally.
+
+3. **Keep an eye on daily sales peaks and record-keeping consistency.**
+   Revenue spiked mid-to-late week—peaking on **March 5 (KES 1,650)**—while **March 1** was the lowest full day at **KES 1,050** (and March 4 recorded only **KES 390** after dropping an unlabeled entry). *So what:* Always write down the product name and quantity for every sale so you don't lose track of stock, and plan extra restocking ahead of busy days like Thursday and Friday.
